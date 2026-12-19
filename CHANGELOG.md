@@ -1,5 +1,14 @@
 # Changelog
 
+## [Unreleased]
+### Changed
+- **Requires Node.js 22 or newer** (was 18). Node 18 is past end of life, and CI only tests 22 and 24. Release this in a new major version
+- Dependency floors raised to the versions CI tests: `@modelcontextprotocol/sdk` ^1.32.2, `axios` ^1.22.0; `@types/node` ^22
+- GitHub Actions are pinned to commit SHAs (Dependabot keeps them updated)
+
+### Added
+- `SECURITY.md`: report vulnerabilities privately through GitHub
+
 ## [5.0.1] — 2026-11-15
 ### Fixed
 - TLS errors now say what to do. A self-signed or untrusted certificate adds "set `PPDM_CA_FILE` (or `NW_`/`DD_`) to its certificate" with a link to the README; a CA file that doesn't match, a host name mismatch and an expired certificate each get their own hint. Other errors are unchanged

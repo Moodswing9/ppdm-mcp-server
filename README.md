@@ -7,7 +7,7 @@
 [![npm](https://img.shields.io/npm/v/ppdm-mcp-server?style=flat-square&color=6366f1)](https://www.npmjs.com/package/ppdm-mcp-server)
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/Moodswing9/ppdm-mcp-server/ci.yml?branch=master&style=flat-square&label=CI)](https://github.com/Moodswing9/ppdm-mcp-server/actions/workflows/ci.yml)
-[![Node](https://img.shields.io/badge/node-18%2B-3b82f6?style=flat-square)](#requirements)
+[![Node](https://img.shields.io/badge/node-22%2B-3b82f6?style=flat-square)](#requirements)
 
 </div>
 
@@ -31,7 +31,7 @@ Each system is optional. Configure only the ones you use; a tool for an unconfig
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 22+
 - Claude Code
 - Network access to the PPDM, NetWorker and/or Data Domain REST APIs, with an account that can read (and, for write tools, change) the relevant objects
 
