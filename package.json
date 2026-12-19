@@ -26,13 +26,13 @@
   "author": "Moodswing9",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
-    "axios": "^1.7.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "axios": "^1.22.0",
     "dotenv": "^18.0.9",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^22.20.8",
     "tsx": "^4.0.0",
     "typescript": "^7.0.2"
   },
@@ -47,6 +47,6 @@
   },
   "homepage": "https://github.com/Moodswing9/ppdm-mcp-server",
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   }
 }
