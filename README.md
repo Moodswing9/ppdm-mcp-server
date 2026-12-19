@@ -12,8 +12,9 @@
 </div>
 
 > [!IMPORTANT]
-> **Upgrading from 4.x:** 5.0 verifies TLS certificates. If your PPDM, NetWorker or Data Domain uses a self-signed certificate, set `PPDM_CA_FILE` / `NW_CA_FILE` / `DD_CA_FILE` (see [TLS certificates](#tls-certificates)), or connections will fail.
-> If you registered `npx -y ppdm-mcp-server` without a version, you already run 5.0. To stay on 4.x until you've set the CA file, register `npx -y ppdm-mcp-server@4` (4.x does **not** verify certificates).
+> **Upgrading from 5.x:** 6.0 requires **Node.js 22 or newer** (5.x ran on Node 18). Nothing else changed. If you registered `npx -y ppdm-mcp-server` without a version on an older Node, you already run 6.0 and it will not start: upgrade Node, or register `npx -y ppdm-mcp-server@5` until you can.
+>
+> **Upgrading from 4.x:** 5.0 and later verify TLS certificates. If your PPDM, NetWorker or Data Domain uses a self-signed certificate, set `PPDM_CA_FILE` / `NW_CA_FILE` / `DD_CA_FILE` (see [TLS certificates](#tls-certificates)), or connections will fail.
 
 ---
 
@@ -44,12 +45,12 @@ Register the server with Claude Code, passing the settings for the systems you u
 ```bash
 claude mcp add ppdm-mcp-server \
   -e PPDM_HOST=ppdm.example.com -e PPDM_USER=admin -e PPDM_PASS=... \
-  -- npx -y ppdm-mcp-server@5
+  -- npx -y ppdm-mcp-server@6
 ```
 
-The first `npx` start downloads the package and can take up to a minute. For instant starts, install it once with `npm install -g ppdm-mcp-server@5` and register `-- ppdm-mcp-server` instead.
+The first `npx` start downloads the package and can take up to a minute. For instant starts, install it once with `npm install -g ppdm-mcp-server@6` and register `-- ppdm-mcp-server` instead.
 
-The `@5` pins the major version, so a future breaking release never reaches you without you choosing it.
+The `@6` pins the major version, so a future breaking release never reaches you without you choosing it.
 
 ---
 
